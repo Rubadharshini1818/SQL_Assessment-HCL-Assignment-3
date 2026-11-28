@@ -1,0 +1,2 @@
+SELECT product_name, FORMAT(SUM(amount), 2) AS total_sales
+FROM sales GROUP BY product_name;
